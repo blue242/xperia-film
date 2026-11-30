@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-30T01:00:00.690574+00:00",
+  "updated_at": "2026-11-30T01:08:11.010332+00:00",
   "total_movies": 286,
   "total_series": 18,
   "total_series_episodes": 216,
-  "total_donghua": 79,
-  "total_donghua_channels_with_episodes": 79,
-  "total_donghua_episodes": 1650,
+  "total_donghua": 77,
+  "total_donghua_channels_with_episodes": 77,
+  "total_donghua_episodes": 1612,
   "featured_hero": [
     {
       "id": "baby-do-die-do-2026",
