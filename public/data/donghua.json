@@ -429,6 +429,67 @@
     "platform": null
   },
   {
+    "id": "wu-dong-qian-kun-s7",
+    "category": "donghua",
+    "title": "Wu Dong Qian Kun S7",
+    "channel_username": "Wu_Dong_Qian_Kun_S7",
+    "channel_link": "https://t.me/Wu_Dong_Qian_Kun_S7",
+    "year": null,
+    "country": "China",
+    "status": "Ongoing",
+    "is_completed_tag": false,
+    "has_sub_indo": true,
+    "season_label": "S.7",
+    "rating": null,
+    "genres": [
+      "Animation",
+      "Action",
+      "Fantasy"
+    ],
+    "studio": null,
+    "studios": [],
+    "latest_episode": 3,
+    "total_uploaded_episodes": 3,
+    "total_episodes": 3,
+    "latest_update": "2026-11-29T06:11:39+00:00",
+    "synopsis": "Mengemban nama Sekte Dao, mereka berangkat menuju Turnamen Antar Sekte. Di dalam Wilayah Iblis Asing, gejolak terus bermunculan dan niat membunuh mengintai dari balik bayang-bayang. Tiga bersaudara Lin Dong, Xiao Diao, dan Xiao Yan kembali berjuang bahu-membahu, menghadapi musuh bebuyutan mereka, Sekte Yuan.",
+    "episodes": [
+      {
+        "episode": 1,
+        "default_link": "https://t.me/Wu_Dong_Qian_Kun_S7/20",
+        "qualities": {
+          "4K": "https://t.me/Wu_Dong_Qian_Kun_S7/29",
+          "1080p": "https://t.me/Wu_Dong_Qian_Kun_S7/20",
+          "720p": "https://t.me/Wu_Dong_Qian_Kun_S7/21",
+          "480p": "https://t.me/Wu_Dong_Qian_Kun_S7/22"
+        }
+      },
+      {
+        "episode": 2,
+        "default_link": "https://t.me/Wu_Dong_Qian_Kun_S7/23",
+        "qualities": {
+          "1080p": "https://t.me/Wu_Dong_Qian_Kun_S7/23",
+          "720p": "https://t.me/Wu_Dong_Qian_Kun_S7/24",
+          "480p": "https://t.me/Wu_Dong_Qian_Kun_S7/25"
+        }
+      },
+      {
+        "episode": 3,
+        "default_link": "https://t.me/Wu_Dong_Qian_Kun_S7/26",
+        "qualities": {
+          "1080p": "https://t.me/Wu_Dong_Qian_Kun_S7/26",
+          "720p": "https://t.me/Wu_Dong_Qian_Kun_S7/27",
+          "480p": "https://t.me/Wu_Dong_Qian_Kun_S7/28"
+        }
+      }
+    ],
+    "poster_local": "posters/donghua/wu-dong-qian-kun-s7.webp",
+    "poster_remote": null,
+    "backdrop_remote": null,
+    "accent_color": "#57a7c6",
+    "platform": null
+  },
+  {
     "id": "tales-of-herding-gods",
     "category": "donghua",
     "title": "Tales Of Herding Gods",
@@ -10406,30 +10467,28 @@
     "platform": null
   },
   {
-    "id": "xi-xing-ji-asura-mad-king-s2",
+    "id": "xi-xing-ji-asura-s2",
     "category": "donghua",
-    "title": "Xi Xing Ji Asura: Mad King S2",
+    "title": "Xi Xing Ji Asura S2",
     "channel_username": "Xi_Xing_Ji_Asura_Mad_King_S2",
     "channel_link": "https://t.me/Xi_Xing_Ji_Asura_Mad_King_S2",
-    "year": 2019,
+    "year": null,
     "country": "China",
-    "status": "Completed",
+    "status": "Ongoing",
     "is_completed_tag": false,
     "has_sub_indo": true,
     "season_label": "S.2",
-    "rating": 6.3,
+    "rating": null,
     "genres": [
+      "Animation",
       "Action",
-      "Adventure",
       "Fantasy"
     ],
-    "studio": "BYMENT",
-    "studios": [
-      "BYMENT"
-    ],
+    "studio": null,
+    "studios": [],
     "latest_episode": 14,
     "total_uploaded_episodes": 14,
-    "total_episodes": 22,
+    "total_episodes": 14,
     "latest_update": "2026-10-24T03:00:19+00:00",
     "synopsis": "Title : Xi Xing Ji Asura: Mad King Season 2 Chinese Title : 狂王 第2季 Alternative : The Westward: Asura Season 2 Type : ONA / Donghua Genre : Action, Adventure, Fantasy, Martial Arts Theme : War, Revenge, Gods, Asura Year : 2026 Episodes : 14 Status : Ongoing Studio : BYMENT Network : Tencent Video Duration : ±18 menit/episode Country : China Subtitle : - Synopsis : Setelah pertempuran besar antara Asura dan para Dewa, Luo Hou kembali menghadapi ancaman yang jauh lebih besar. Sebagai Raja Gila, ia menolak tunduk pada aturan Langit dan memilih melawan kekuatan surgawi yang telah mengendalikan dunia selama ribuan tahun. Bersama para pejuang Asura, Luo Hou harus menghadapi perang yang semakin brutal sekaligus mengungkap kebenaran di balik permusuhan antara Asura dan para Dewa. Di tengah konflik yang mempertaruhkan nasib seluruh dunia, ia terus",
     "episodes": [
@@ -10555,10 +10614,10 @@
         }
       }
     ],
-    "poster_local": "posters/donghua/xi-xing-ji-asura-mad-king-s2.webp",
-    "poster_remote": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx114560-DmcGKfpeUv1F.png",
+    "poster_local": "posters/donghua/xi-xing-ji-asura-s2.webp",
+    "poster_remote": null,
     "backdrop_remote": null,
-    "accent_color": "#c67057",
+    "accent_color": "#c64b69",
     "platform": null
   },
   {
@@ -11133,6 +11192,84 @@
     "poster_remote": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx185874-aU3e6tBT6wwA.jpg",
     "backdrop_remote": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/185874-IdGyh1EBG91I.jpg",
     "accent_color": "#577ec6",
+    "platform": null
+  },
+  {
+    "id": "the-fabulous-sword-god",
+    "category": "donghua",
+    "title": "The Fabulous Sword God",
+    "channel_username": "The_Fabulous_Sword_God",
+    "channel_link": "https://t.me/The_Fabulous_Sword_God",
+    "year": 2020,
+    "country": "China",
+    "status": "Completed",
+    "is_completed_tag": false,
+    "has_sub_indo": true,
+    "season_label": "S.1",
+    "rating": 6.3,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "studio": null,
+    "studios": [],
+    "latest_episode": 5,
+    "total_uploaded_episodes": 5,
+    "total_episodes": 26,
+    "latest_update": "2026-10-19T03:41:37+00:00",
+    "synopsis": "This is a world that only the strongest gets to rule. The ancient alchemy is about to rip a hole in the universe while the flaming sword of heaven is going to put an end to the cycle of lives. Rulers of thousands of realms are killed by one that has the bloodline of Titan. Qin Nan, the chosen one, who has cultivated an invincible martial art, has embarked on the road to eternity by defeating countless geniuses and dominating the heavens!",
+    "episodes": [
+      {
+        "episode": 1,
+        "default_link": "https://t.me/The_Fabulous_Sword_God/5",
+        "qualities": {
+          "1080p": "https://t.me/The_Fabulous_Sword_God/5",
+          "720p": "https://t.me/The_Fabulous_Sword_God/6",
+          "480p": "https://t.me/The_Fabulous_Sword_God/7"
+        }
+      },
+      {
+        "episode": 2,
+        "default_link": "https://t.me/The_Fabulous_Sword_God/8",
+        "qualities": {
+          "1080p": "https://t.me/The_Fabulous_Sword_God/8",
+          "720p": "https://t.me/The_Fabulous_Sword_God/9",
+          "480p": "https://t.me/The_Fabulous_Sword_God/10"
+        }
+      },
+      {
+        "episode": 3,
+        "default_link": "https://t.me/The_Fabulous_Sword_God/11",
+        "qualities": {
+          "1080p": "https://t.me/The_Fabulous_Sword_God/11",
+          "720p": "https://t.me/The_Fabulous_Sword_God/12",
+          "480p": "https://t.me/The_Fabulous_Sword_God/13"
+        }
+      },
+      {
+        "episode": 4,
+        "default_link": "https://t.me/The_Fabulous_Sword_God/14",
+        "qualities": {
+          "1080p": "https://t.me/The_Fabulous_Sword_God/14",
+          "720p": "https://t.me/The_Fabulous_Sword_God/15",
+          "480p": "https://t.me/The_Fabulous_Sword_God/16"
+        }
+      },
+      {
+        "episode": 5,
+        "default_link": "https://t.me/The_Fabulous_Sword_God/17",
+        "qualities": {
+          "1080p": "https://t.me/The_Fabulous_Sword_God/17",
+          "720p": "https://t.me/The_Fabulous_Sword_God/18",
+          "480p": "https://t.me/The_Fabulous_Sword_God/19"
+        }
+      }
+    ],
+    "poster_local": "posters/donghua/the-fabulous-sword-god.webp",
+    "poster_remote": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx150491-xs7EoHHt1wyQ.jpg",
+    "backdrop_remote": null,
+    "accent_color": "#c67157",
     "platform": null
   },
   {
@@ -15225,6 +15362,48 @@
     "poster_remote": null,
     "backdrop_remote": null,
     "accent_color": "#c67257",
+    "platform": null
+  },
+  {
+    "id": "aliens-among-immortals-2",
+    "category": "donghua",
+    "title": "Aliens Among Immortals",
+    "channel_username": "Aliens_Among_Immortals_S1",
+    "channel_link": "https://t.me/Aliens_Among_Immortals_S1",
+    "year": 2026,
+    "country": "China",
+    "status": "Completed",
+    "is_completed_tag": false,
+    "has_sub_indo": true,
+    "season_label": "S.1",
+    "rating": 7.0,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Fantasy"
+    ],
+    "studio": "Soyep",
+    "studios": [
+      "Soyep"
+    ],
+    "latest_episode": 28,
+    "total_uploaded_episodes": 1,
+    "total_episodes": 60,
+    "latest_update": "2026-05-21T10:47:00+00:00",
+    "synopsis": "Dua pembunuh abadi dari faksi berbeda terpaksa menikah karena intrik. Diam-diam mereka saling incar harta karun musuh, tapi tanpa sadar sama-sama alien yang rumahnya hancur oleh \"Kekosongan\". Kini mereka bersekutu, mencari pesawat luar angkasa yang hilang sambil melawan seluruh dunia kultivasi.",
+    "episodes": [
+      {
+        "episode": 28,
+        "default_link": "https://t.me/Aliens_Among_Immortals_S1/5",
+        "qualities": {
+          "1080p": "https://t.me/Aliens_Among_Immortals_S1/5"
+        }
+      }
+    ],
+    "poster_local": "posters/donghua/aliens-among-immortals-2.webp",
+    "poster_remote": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207534-7T5sdRHO9qGs.jpg",
+    "backdrop_remote": null,
+    "accent_color": "#57a4c6",
     "platform": null
   }
 ]
