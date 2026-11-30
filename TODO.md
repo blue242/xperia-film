@@ -29,6 +29,7 @@
 - [x] Tambahkan auto-discovery live channel publik Donghua berbendera `🇮🇩` lintas akun (`blue` & `Forge`) di `config_sync.py` (`load_all_donghua_credentials`) & `collector_donghua.py` (`discover_live_flagged_donghua_channels` dengan pengecualian channel gudang non-donghua & notifikasi channel Private), serta perbarui IP LAN Realme `.2` di `scripts/sync_and_deploy.ps1`.
 - [x] Daftarkan SSH deploy key `github-xperia-film` (read-write) ke `blue242/xperia-film`, pasang `upmini.sh` -> `/data/data/com.termux/files/usr/bin/upmini`, serta clone `xperia_film_repo` di **Realme** dan **Xperia**.
 - [x] Upgrade `scripts/sync_and_deploy.ps1` (deteksi otomatis Realme/Xperia/ARP port 8022 -> remote `upmini` -> `git pull --rebase`), tambah `upmini.cmd`, dan tambah script `"sync"` di `package.json`.
+- [x] Tambah anti-cache fetch JSON (`?v=` + `cache: 'no-store'`) di `src/hooks/useCatalogData.ts` & meta anti-cache di `index.html`, serta pasang filter `_EXCLUDED_DONGHUA_USERNAMES` di `_ingest()` `collector_donghua.py` + bersihkan 2 entri/poster salah kategori (`film_fast_update`, `Gudang_Series_Terbaru`).
 
 ## Pekerjaan Tertunda / Opsional Ke Depan
 - [ ] Opsional: Aktifkan Main Mini App via `@BotFather` (`/setmainapp` -> `@xperiafilm_bot`) bila ingin `has_main_web_app=true` untuk direct link `https://t.me/xperiafilm_bot?startapp`.

@@ -33,11 +33,13 @@ export function useCatalogData(): UseCatalogDataReturn {
     setError(null);
 
     try {
+      const bust = `v=${Date.now()}`;
+      const fetchOpts: RequestInit = { cache: 'no-store' };
       const [statsRes, moviesRes, seriesRes, donghuaRes] = await Promise.all([
-        fetch(resolveAssetUrl('data/catalog_stats.json')),
-        fetch(resolveAssetUrl('data/movies.json')),
-        fetch(resolveAssetUrl('data/series.json')),
-        fetch(resolveAssetUrl('data/donghua.json')),
+        fetch(`${resolveAssetUrl('data/catalog_stats.json')}?${bust}`, fetchOpts),
+        fetch(`${resolveAssetUrl('data/movies.json')}?${bust}`, fetchOpts),
+        fetch(`${resolveAssetUrl('data/series.json')}?${bust}`, fetchOpts),
+        fetch(`${resolveAssetUrl('data/donghua.json')}?${bust}`, fetchOpts),
       ]);
 
       if (!statsRes.ok || !moviesRes.ok || !seriesRes.ok || !donghuaRes.ok) {
