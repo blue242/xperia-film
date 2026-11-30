@@ -4,13 +4,13 @@
 
 ### A. Data Pipeline & Poster Engine (Termux Realme & Termux Xperia)
 Lokasi sinkronisasi: `~/DOPESSORNO/xperia_film_sync/` (membaca sumber secara *read-only*) + clone deploy `~/DOPESSORNO/xperia_film_repo/` (via SSH deploy key `github-xperia-film`):
-- `config_sync.py` — Loader kredensial `~/.config/dopessorno/media_hub/environment`, `~/DOPESSORNO/donghua_catalog/`, `TMDB_API_KEY`, `MEDIA_HUB_DIR`, dan `DONGHUA_SOURCES_PATH`.
+- `config_sync.py` — Loader kredensial `~/.config/dopessorno/media_hub/environment`, `~/DOPESSORNO/donghua_catalog/` (`load_donghua_credentials` & `load_all_donghua_credentials` lintas akun `blue`/`Forge`), `TMDB_API_KEY`, `MEDIA_HUB_DIR`, dan `DONGHUA_SOURCES_PATH`.
 - `session_guard.py` — `safe_telegram_client` yang menyalin `.session` sementara ke `$TMPDIR/xperia_sync_sessions/` (`receive_updates=False`) agar bebas SQLite lock dan otomatis terhapus di `finally:`.
 - `enricher_api.py` — Enricher konkuren ke TMDB v3 & AniList GraphQL + cache `cache/api_cache.json`.
 - `poster_downloader.py` — Konverter `.webp` (`420px` poster, `1280px` hero backdrop) + ekstraktor `accent_color` vibran.
 - `collector_movies.py` — Kolektor film `@film_fast_update` (termasuk multi-part & resolusi).
 - `collector_series.py` — Live scanner `@Gudang_Series_Terbaru` (impor *read-only* `SeriesChannelScanner`, `parse_series_meta`, `parse_series_episode`, & `build_series_index` dari `~/DOPESSORNO/media_hub/series_index/`, fallback ke `series_catalog.json`).
-- `collector_donghua.py` — Union sumber channel publik lintas HP (`~/DOPESSORNO/donghua_catalog/donghua.json` + `output/data/donghua_sources.json` tanpa kredensial) + kolektor episode multi-resolusi.
+- `collector_donghua.py` — Auto-discovery live channel publik berbendera `🇮🇩` lintas akun Donghua (`blue` & `Forge`, pengecualian channel gudang/index & info channel Private) + union sumber (`donghua.json` + `donghua_sources.json` tanpa kredensial) + kolektor episode multi-resolusi.
 - `exporter.py` — Validator mandiri & ekspor JSON atomik ke `output/` (menjaga `updated_at` bila tidak ada perubahan katalog).
 - `run_sync.py` — Entrypoint sinkronisasi penuh & mode cepat parsial (`--only all|film|series|donghua`).
 - `upmini.sh` — Orkestrator 1-perintah Termux (terpasang di `/data/data/com.termux/files/usr/bin/upmini`): `git reset --hard origin/main`, sync baseline, jalankan `run_sync.py`, perbarui `public/`, commit & push bila ada perubahan.

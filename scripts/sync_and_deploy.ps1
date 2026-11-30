@@ -27,7 +27,7 @@ $DeviceProfiles = @{
         Label = "Realme"
         User  = "u0_a445"
         Key   = Join-Path $SshDir "id_ed25519"
-        Hosts = @("192.168.100.3", "192.168.100.60", "100.94.171.52")
+        Hosts = @("192.168.100.2", "192.168.100.3", "192.168.100.60", "100.94.171.52")
     }
     xperia = @{
         Label = "Xperia"

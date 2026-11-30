@@ -26,6 +26,7 @@
 ## Selesai (Tahap 5 — Multi-Device One-Command Sync `upmini`)
 - [x] Upgrade `collector_series.py` untuk live scan `@Gudang_Series_Terbaru` (impor *read-only* `series_index` di `~/DOPESSORNO/media_hub`, fallback ke `series_catalog.json`).
 - [x] Tambahkan union sumber donghua lintas HP (`donghua.json` + `donghua_sources.json` non-rahasia) di `collector_donghua.py` & mode cepat `--only all|film|series|donghua` di `run_sync.py` + `exporter.py`.
+- [x] Tambahkan auto-discovery live channel publik Donghua berbendera `🇮🇩` lintas akun (`blue` & `Forge`) di `config_sync.py` (`load_all_donghua_credentials`) & `collector_donghua.py` (`discover_live_flagged_donghua_channels` dengan pengecualian channel gudang non-donghua & notifikasi channel Private), serta perbarui IP LAN Realme `.2` di `scripts/sync_and_deploy.ps1`.
 - [x] Daftarkan SSH deploy key `github-xperia-film` (read-write) ke `blue242/xperia-film`, pasang `upmini.sh` -> `/data/data/com.termux/files/usr/bin/upmini`, serta clone `xperia_film_repo` di **Realme** dan **Xperia**.
 - [x] Upgrade `scripts/sync_and_deploy.ps1` (deteksi otomatis Realme/Xperia/ARP port 8022 -> remote `upmini` -> `git pull --rebase`), tambah `upmini.cmd`, dan tambah script `"sync"` di `package.json`.
 
