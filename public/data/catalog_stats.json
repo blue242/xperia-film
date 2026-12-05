@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-30T01:08:11.010332+00:00",
+  "updated_at": "2026-12-05T12:52:41.560656+00:00",
   "total_movies": 286,
   "total_series": 18,
   "total_series_episodes": 216,
-  "total_donghua": 77,
-  "total_donghua_channels_with_episodes": 77,
-  "total_donghua_episodes": 1612,
+  "total_donghua": 78,
+  "total_donghua_channels_with_episodes": 78,
+  "total_donghua_episodes": 1649,
   "featured_hero": [
     {
       "id": "baby-do-die-do-2026",
@@ -66,14 +66,14 @@
       "country": "China",
       "quality": null,
       "season_label": "S.1",
-      "latest_episode": 191,
+      "latest_episode": 192,
       "duration_label": null,
       "status": "Ongoing",
       "synopsis": "Shrouding the Heavens (遮天) adalah novel fantasi kultivasi epik karya Chen Dong. Kisahnya mengikuti Ye Fan yang bersama teman-temannya terseret ke dunia lain. Mereka berjuang menembus batas kultivasi kuno, melawan makhluk mitologis, dan mengungkap rahasia alam semesta untuk mencapai keabadian.",
       "poster_local": "posters/donghua/shrouding-the-heavens.webp",
       "backdrop_local": "posters/backdrops/shrouding-the-heavens.webp",
       "accent_color": "#c6a357",
-      "watch_link": "https://t.me/Shrouding_the_Heavenss/102"
+      "watch_link": "https://t.me/Shrouding_the_Heavenss/105"
     },
     {
       "id": "rock-bottom-2026",
@@ -202,14 +202,14 @@
       "country": "China",
       "quality": null,
       "season_label": "S.1",
-      "latest_episode": 251,
+      "latest_episode": 252,
       "duration_label": null,
       "status": "Ongoing",
       "synopsis": "On the Earth, a catastrophe triggered the variation of all kinds of species. The superior survived and the inferior were extinct. Under this circumstance, Luo Feng inherited from the owner of Yunmo Star and became one of the three strongest people on the Earth. He lost his flesh during the fight against giant swallowed monster but then he took the flesh of the monster. In the flesh, he developed a human body. Later, he stepped out of the Earth and headed to the universe.",
       "poster_local": "posters/donghua/swallowed-star.webp",
       "backdrop_local": "posters/backdrops/swallowed-star.webp",
       "accent_color": "#559fc6",
-      "watch_link": "https://t.me/Swallowed_Star_S1/80"
+      "watch_link": "https://t.me/Swallowed_Star_S1/83"
     },
     {
       "id": "facing-el-chapo-2026",
