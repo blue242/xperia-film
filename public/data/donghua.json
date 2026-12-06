@@ -1,5 +1,1201 @@
 [
   {
+    "id": "renegade-immortal",
+    "category": "donghua",
+    "title": "Renegade Immortal",
+    "channel_username": "Renegade_Immortal1",
+    "channel_link": "https://t.me/Renegade_Immortal1",
+    "year": 2023,
+    "country": "China",
+    "status": "Ongoing",
+    "is_completed_tag": false,
+    "has_sub_indo": true,
+    "season_label": "S.1",
+    "rating": 8.3,
+    "genres": [
+      "Animation",
+      "Drama",
+      "Action",
+      "Adventure"
+    ],
+    "studio": null,
+    "studios": [],
+    "latest_episode": 170,
+    "total_uploaded_episodes": 33,
+    "total_episodes": 33,
+    "latest_update": "2026-12-06T12:32:32+00:00",
+    "synopsis": "Wang Lin adalah anak yang sangat cerdas dengan orang tua yang penuh kasih. Meskipun dia dan orang tuanya dijauhi oleh anggota keluarga mereka yang lain, orang tuanya selalu berharap besar bahwa suatu hari dia akan menjadi seseorang yang hebat.",
+    "episodes": [
+      {
+        "episode": 1,
+        "default_link": "https://t.me/Renegade_Immortal1/193",
+        "qualities": {
+          "4K": "https://t.me/Renegade_Immortal1/196",
+          "1080p": "https://t.me/Renegade_Immortal1/193",
+          "720p": "https://t.me/Renegade_Immortal1/191"
+        }
+      },
+      {
+        "episode": 2,
+        "default_link": "https://t.me/Renegade_Immortal1/197",
+        "qualities": {
+          "4K": "https://t.me/Renegade_Immortal1/197"
+        }
+      },
+      {
+        "episode": 3,
+        "default_link": "https://t.me/Renegade_Immortal1/198",
+        "qualities": {
+          "4K": "https://t.me/Renegade_Immortal1/198"
+        }
+      },
+      {
+        "episode": 141,
+        "default_link": "https://t.me/Renegade_Immortal1/73",
+        "qualities": {
+          "1080p": "https://t.me/Renegade_Immortal1/73",
+          "720p": "https://t.me/Renegade_Immortal1/72"
+        }
+      },
+      {
+        "episode": 142,
+        "default_link": "https://t.me/Renegade_Immortal1/75",
+        "qualities": {
+          "1080p": "https://t.me/Renegade_Immortal1/75",
+          "720p": "https://t.me/Renegade_Immortal1/76"
+        }
+      },
+      {
+        "episode": 143,
+        "default_link": "https://t.me/Renegade_Immortal1/84",
+        "qualities": {
+          "1080p": "https://t.me/Renegade_Immortal1/84",
+          "720p": "https://t.me/Renegade_Immortal1/86"
+        }
+      },
+      {
+        "episode": 144,
+        "default_link": "https://t.me/Renegade_Immortal1/95",
+        "qualities": {
+          "1080p": "https://t.me/Renegade_Immortal1/95",
+          "720p": "https://t.me/Renegade_Immortal1/94"
+        }
+      },
+      {
+        "episode": 145,
+        "default_link": "https://t.me/Renegade_Immortal1/97",
+        "qualities": {
+          "4K": "https://t.me/Renegade_Immortal1/161",
+          "1080p": "https://t.me/Renegade_Immortal1/97",
+          "720p": "https://t.me/Renegade_Immortal1/98"
+        }
+      },
+      {
+        "episode": 146,
+        "default_link": "https://t.me/Renegade_Immortal1/108",
+        "qualities": {
+          "1080p": "https://t.me/Renegade_Immortal1/108",
+          "720p": "https://t.me/Renegade_Immortal1/107"
+        }
+      },
+      {
+        "episode": 147,
+        "default_link": "https://t.me/Renegade_Immortal1/115",
+        "qualities": {
+          "1080p": "https://t.me/Renegade_Immortal1/115",
+          "720p": "https://t.me/Renegade_Immortal1/114"
+        }
+      },
+      {
+        "episode": 148,
+        "default_link": "https://t.me/Renegade_Immortal1/118",
+        "qualities": {
+          "1080p": "https://t.me/Renegade_Immortal1/118",
+          "720p": "https://t.me/Renegade_Immortal1/117"
+        }
+      },
+      {
+        "episode": 149,
+        "default_link": "https://t.me/Renegade_Immortal1/127",
+        "qualities": {
+          "1080p": "https://t.me/Renegade_Immortal1/127",
+          "720p": "https://t.me/Renegade_Immortal1/126"
+        }
+      },
+      {
+        "episode": 150,
+        "default_link": "https://t.me/Renegade_Immortal1/131",
+        "qualities": {
+          "1080p": "https://t.me/Renegade_Immortal1/131",
+          "720p": "https://t.me/Renegade_Immortal1/130"
+        }
+      },
+      {
+        "episode": 151,
+        "default_link": "https://t.me/Renegade_Immortal1/139",
+        "qualities": {
+          "1080p": "https://t.me/Renegade_Immortal1/139",
+          "720p": "https://t.me/Renegade_Immortal1/138"
+        }
+      },
+      {
+        "episode": 152,
+        "default_link": "https://t.me/Renegade_Immortal1/144",
+        "qualities": {
+          "1080p": "https://t.me/Renegade_Immortal1/144",
+          "720p": "https://t.me/Renegade_Immortal1/145"
+        }
+      },
+      {
+        "episode": 153,
+        "default_link": "https://t.me/Renegade_Immortal1/147",
+        "qualities": {
+          "1080p": "https://t.me/Renegade_Immortal1/147",
+          "720p": "https://t.me/Renegade_Immortal1/148"
+        }
+      },
+      {
+        "episode": 154,
+        "default_link": "https://t.me/Renegade_Immortal1/151",
+        "qualities": {
+          "4K": "https://t.me/Renegade_Immortal1/153",
+          "1080p": "https://t.me/Renegade_Immortal1/151",
+          "720p": "https://t.me/Renegade_Immortal1/152"
+        }
+      },
+      {
+        "episode": 155,
+        "default_link": "https://t.me/Renegade_Immortal1/156",
+        "qualities": {
+          "1080p": "https://t.me/Renegade_Immortal1/156",
+          "720p": "https://t.me/Renegade_Immortal1/157"
+        }
+      },
+      {
+        "episode": 156,
+        "default_link": "https://t.me/Renegade_Immortal1/162",
+        "qualities": {
+          "4K": "https://t.me/Renegade_Immortal1/164",
+          "1080p": "https://t.me/Renegade_Immortal1/162",
+          "720p": "https://t.me/Renegade_Immortal1/163"
+        }
+      },
+      {
+        "episode": 157,
+        "default_link": "https://t.me/Renegade_Immortal1/169",
+        "qualities": {
+          "4K": "https://t.me/Renegade_Immortal1/172",
+          "1080p": "https://t.me/Renegade_Immortal1/169",
+          "720p": "https://t.me/Renegade_Immortal1/170"
+        }
+      },
+      {
+        "episode": 158,
+        "default_link": "https://t.me/Renegade_Immortal1/173",
+        "qualities": {
+          "4K": "https://t.me/Renegade_Immortal1/176",
+          "1080p": "https://t.me/Renegade_Immortal1/173",
+          "720p": "https://t.me/Renegade_Immortal1/174"
+        }
+      },
+      {
+        "episode": 159,
+        "default_link": "https://t.me/Renegade_Immortal1/177",
+        "qualities": {
+          "4K": "https://t.me/Renegade_Immortal1/180",
+          "1080p": "https://t.me/Renegade_Immortal1/177",
+          "720p": "https://t.me/Renegade_Immortal1/179",
+          "480p": "https://t.me/Renegade_Immortal1/178"
+        }
+      },
+      {
+        "episode": 160,
+        "default_link": "https://t.me/Renegade_Immortal1/184",
+        "qualities": {
+          "4K": "https://t.me/Renegade_Immortal1/187",
+          "1080p": "https://t.me/Renegade_Immortal1/184",
+          "720p": "https://t.me/Renegade_Immortal1/185",
+          "480p": "https://t.me/Renegade_Immortal1/186"
+        }
+      },
+      {
+        "episode": 161,
+        "default_link": "https://t.me/Renegade_Immortal1/199",
+        "qualities": {
+          "4K": "https://t.me/Renegade_Immortal1/202",
+          "1080p": "https://t.me/Renegade_Immortal1/199",
+          "720p": "https://t.me/Renegade_Immortal1/200",
+          "480p": "https://t.me/Renegade_Immortal1/201"
+        }
+      },
+      {
+        "episode": 162,
+        "default_link": "https://t.me/Renegade_Immortal1/205",
+        "qualities": {
+          "4K": "https://t.me/Renegade_Immortal1/208",
+          "1080p": "https://t.me/Renegade_Immortal1/205",
+          "720p": "https://t.me/Renegade_Immortal1/206",
+          "480p": "https://t.me/Renegade_Immortal1/207"
+        }
+      },
+      {
+        "episode": 163,
+        "default_link": "https://t.me/Renegade_Immortal1/210",
+        "qualities": {
+          "4K": "https://t.me/Renegade_Immortal1/213",
+          "1080p": "https://t.me/Renegade_Immortal1/210",
+          "720p": "https://t.me/Renegade_Immortal1/211",
+          "480p": "https://t.me/Renegade_Immortal1/212"
+        }
+      },
+      {
+        "episode": 164,
+        "default_link": "https://t.me/Renegade_Immortal1/214",
+        "qualities": {
+          "4K": "https://t.me/Renegade_Immortal1/218",
+          "1080p": "https://t.me/Renegade_Immortal1/214",
+          "720p": "https://t.me/Renegade_Immortal1/216",
+          "480p": "https://t.me/Renegade_Immortal1/215"
+        }
+      },
+      {
+        "episode": 165,
+        "default_link": "https://t.me/Renegade_Immortal1/220",
+        "qualities": {
+          "4K": "https://t.me/Renegade_Immortal1/223",
+          "1080p": "https://t.me/Renegade_Immortal1/220",
+          "720p": "https://t.me/Renegade_Immortal1/221",
+          "480p": "https://t.me/Renegade_Immortal1/222"
+        }
+      },
+      {
+        "episode": 166,
+        "default_link": "https://t.me/Renegade_Immortal1/225",
+        "qualities": {
+          "4K": "https://t.me/Renegade_Immortal1/228",
+          "1080p": "https://t.me/Renegade_Immortal1/225",
+          "720p": "https://t.me/Renegade_Immortal1/226",
+          "480p": "https://t.me/Renegade_Immortal1/227"
+        }
+      },
+      {
+        "episode": 167,
+        "default_link": "https://t.me/Renegade_Immortal1/229",
+        "qualities": {
+          "4K": "https://t.me/Renegade_Immortal1/232",
+          "1080p": "https://t.me/Renegade_Immortal1/229",
+          "720p": "https://t.me/Renegade_Immortal1/231",
+          "480p": "https://t.me/Renegade_Immortal1/230"
+        }
+      },
+      {
+        "episode": 168,
+        "default_link": "https://t.me/Renegade_Immortal1/233",
+        "qualities": {
+          "1080p": "https://t.me/Renegade_Immortal1/233",
+          "720p": "https://t.me/Renegade_Immortal1/234",
+          "480p": "https://t.me/Renegade_Immortal1/235"
+        }
+      },
+      {
+        "episode": 169,
+        "default_link": "https://t.me/Renegade_Immortal1/238",
+        "qualities": {
+          "4K": "https://t.me/Renegade_Immortal1/241",
+          "1080p": "https://t.me/Renegade_Immortal1/238",
+          "720p": "https://t.me/Renegade_Immortal1/239",
+          "480p": "https://t.me/Renegade_Immortal1/240"
+        }
+      },
+      {
+        "episode": 170,
+        "default_link": "https://t.me/Renegade_Immortal1/243",
+        "qualities": {
+          "4K": "https://t.me/Renegade_Immortal1/247",
+          "1080p": "https://t.me/Renegade_Immortal1/243",
+          "720p": "https://t.me/Renegade_Immortal1/244",
+          "480p": "https://t.me/Renegade_Immortal1/245"
+        }
+      }
+    ],
+    "poster_local": "posters/donghua/renegade-immortal.webp",
+    "poster_remote": "https://image.tmdb.org/t/p/w500/wbZVuX5wbliibnuzphp2EsEhqF5.jpg",
+    "backdrop_remote": "https://image.tmdb.org/t/p/w1280/crn53sSGWRZ8wAtEGso52nepEkz.jpg",
+    "accent_color": "#c63c35",
+    "platform": null
+  },
+  {
+    "id": "tales-of-herding-gods",
+    "category": "donghua",
+    "title": "Tales Of Herding Gods",
+    "channel_username": "tales_of_hearding_gods",
+    "channel_link": "https://t.me/tales_of_hearding_gods",
+    "year": 2024,
+    "country": "China",
+    "status": "Ongoing",
+    "is_completed_tag": false,
+    "has_sub_indo": true,
+    "season_label": "S.1",
+    "rating": 8.0,
+    "genres": [
+      "Animation",
+      "Sci-Fi",
+      "Fantasy",
+      "Action",
+      "Adventure"
+    ],
+    "studio": null,
+    "studios": [],
+    "latest_episode": 112,
+    "total_uploaded_episodes": 30,
+    "total_episodes": 30,
+    "latest_update": "2026-12-06T05:01:15+00:00",
+    "synopsis": "Di sebuah desa terpencil, tinggal sembilan orang tua misterius bersama seorang pemuda yang mereka besarkan, Qin Mu. Suatu hari, sapi yang digembalakan Qin Mu tiba-tiba berbicara, mengungkapkan bahwa Da Xu, tanah yang ditinggalkan para dewa, penuh dengan bahaya dan keindahan yang misterius.",
+    "episodes": [
+      {
+        "episode": 83,
+        "default_link": "https://t.me/tales_of_hearding_gods/9",
+        "qualities": {
+          "1080p": "https://t.me/tales_of_hearding_gods/9",
+          "720p": "https://t.me/tales_of_hearding_gods/8"
+        }
+      },
+      {
+        "episode": 84,
+        "default_link": "https://t.me/tales_of_hearding_gods/12",
+        "qualities": {
+          "1080p": "https://t.me/tales_of_hearding_gods/12"
+        }
+      },
+      {
+        "episode": 85,
+        "default_link": "https://t.me/tales_of_hearding_gods/14",
+        "qualities": {
+          "1080p": "https://t.me/tales_of_hearding_gods/14",
+          "720p": "https://t.me/tales_of_hearding_gods/13"
+        }
+      },
+      {
+        "episode": 86,
+        "default_link": "https://t.me/tales_of_hearding_gods/16",
+        "qualities": {
+          "1080p": "https://t.me/tales_of_hearding_gods/16",
+          "720p": "https://t.me/tales_of_hearding_gods/15"
+        }
+      },
+      {
+        "episode": 87,
+        "default_link": "https://t.me/tales_of_hearding_gods/18",
+        "qualities": {
+          "1080p": "https://t.me/tales_of_hearding_gods/18",
+          "720p": "https://t.me/tales_of_hearding_gods/17"
+        }
+      },
+      {
+        "episode": 88,
+        "default_link": "https://t.me/tales_of_hearding_gods/20",
+        "qualities": {
+          "1080p": "https://t.me/tales_of_hearding_gods/20",
+          "720p": "https://t.me/tales_of_hearding_gods/19"
+        }
+      },
+      {
+        "episode": 89,
+        "default_link": "https://t.me/tales_of_hearding_gods/24",
+        "qualities": {
+          "1080p": "https://t.me/tales_of_hearding_gods/24",
+          "720p": "https://t.me/tales_of_hearding_gods/23"
+        }
+      },
+      {
+        "episode": 90,
+        "default_link": "https://t.me/tales_of_hearding_gods/26",
+        "qualities": {
+          "1080p": "https://t.me/tales_of_hearding_gods/26",
+          "720p": "https://t.me/tales_of_hearding_gods/25"
+        }
+      },
+      {
+        "episode": 91,
+        "default_link": "https://t.me/tales_of_hearding_gods/29",
+        "qualities": {
+          "1080p": "https://t.me/tales_of_hearding_gods/29",
+          "720p": "https://t.me/tales_of_hearding_gods/28"
+        }
+      },
+      {
+        "episode": 92,
+        "default_link": "https://t.me/tales_of_hearding_gods/32",
+        "qualities": {
+          "1080p": "https://t.me/tales_of_hearding_gods/32",
+          "720p": "https://t.me/tales_of_hearding_gods/31"
+        }
+      },
+      {
+        "episode": 93,
+        "default_link": "https://t.me/tales_of_hearding_gods/35",
+        "qualities": {
+          "1080p": "https://t.me/tales_of_hearding_gods/35",
+          "720p": "https://t.me/tales_of_hearding_gods/36"
+        }
+      },
+      {
+        "episode": 94,
+        "default_link": "https://t.me/tales_of_hearding_gods/39",
+        "qualities": {
+          "1080p": "https://t.me/tales_of_hearding_gods/39",
+          "720p": "https://t.me/tales_of_hearding_gods/40"
+        }
+      },
+      {
+        "episode": 95,
+        "default_link": "https://t.me/tales_of_hearding_gods/42",
+        "qualities": {
+          "1080p": "https://t.me/tales_of_hearding_gods/42",
+          "720p": "https://t.me/tales_of_hearding_gods/43"
+        }
+      },
+      {
+        "episode": 96,
+        "default_link": "https://t.me/tales_of_hearding_gods/45",
+        "qualities": {
+          "1080p": "https://t.me/tales_of_hearding_gods/45",
+          "720p": "https://t.me/tales_of_hearding_gods/46"
+        }
+      },
+      {
+        "episode": 97,
+        "default_link": "https://t.me/tales_of_hearding_gods/48",
+        "qualities": {
+          "4K": "https://t.me/tales_of_hearding_gods/51",
+          "1080p": "https://t.me/tales_of_hearding_gods/48",
+          "720p": "https://t.me/tales_of_hearding_gods/50"
+        }
+      },
+      {
+        "episode": 98,
+        "default_link": "https://t.me/tales_of_hearding_gods/52",
+        "qualities": {
+          "4K": "https://t.me/tales_of_hearding_gods/55",
+          "1080p": "https://t.me/tales_of_hearding_gods/52",
+          "720p": "https://t.me/tales_of_hearding_gods/53"
+        }
+      },
+      {
+        "episode": 99,
+        "default_link": "https://t.me/tales_of_hearding_gods/59",
+        "qualities": {
+          "4K": "https://t.me/tales_of_hearding_gods/61",
+          "1080p": "https://t.me/tales_of_hearding_gods/59",
+          "720p": "https://t.me/tales_of_hearding_gods/60"
+        }
+      },
+      {
+        "episode": 100,
+        "default_link": "https://t.me/tales_of_hearding_gods/63",
+        "qualities": {
+          "4K": "https://t.me/tales_of_hearding_gods/65",
+          "1080p": "https://t.me/tales_of_hearding_gods/63",
+          "720p": "https://t.me/tales_of_hearding_gods/64"
+        }
+      },
+      {
+        "episode": 101,
+        "default_link": "https://t.me/tales_of_hearding_gods/66",
+        "qualities": {
+          "1080p": "https://t.me/tales_of_hearding_gods/66",
+          "720p": "https://t.me/tales_of_hearding_gods/67",
+          "480p": "https://t.me/tales_of_hearding_gods/68"
+        }
+      },
+      {
+        "episode": 102,
+        "default_link": "https://t.me/tales_of_hearding_gods/73",
+        "qualities": {
+          "4K": "https://t.me/tales_of_hearding_gods/76",
+          "1080p": "https://t.me/tales_of_hearding_gods/73",
+          "720p": "https://t.me/tales_of_hearding_gods/74",
+          "480p": "https://t.me/tales_of_hearding_gods/75"
+        }
+      },
+      {
+        "episode": 103,
+        "default_link": "https://t.me/tales_of_hearding_gods/78",
+        "qualities": {
+          "4K": "https://t.me/tales_of_hearding_gods/81",
+          "1080p": "https://t.me/tales_of_hearding_gods/78",
+          "720p": "https://t.me/tales_of_hearding_gods/79",
+          "480p": "https://t.me/tales_of_hearding_gods/80"
+        }
+      },
+      {
+        "episode": 104,
+        "default_link": "https://t.me/tales_of_hearding_gods/83",
+        "qualities": {
+          "4K": "https://t.me/tales_of_hearding_gods/86",
+          "1080p": "https://t.me/tales_of_hearding_gods/83",
+          "720p": "https://t.me/tales_of_hearding_gods/84",
+          "480p": "https://t.me/tales_of_hearding_gods/85"
+        }
+      },
+      {
+        "episode": 105,
+        "default_link": "https://t.me/tales_of_hearding_gods/88",
+        "qualities": {
+          "4K": "https://t.me/tales_of_hearding_gods/91",
+          "1080p": "https://t.me/tales_of_hearding_gods/88",
+          "720p": "https://t.me/tales_of_hearding_gods/89",
+          "480p": "https://t.me/tales_of_hearding_gods/90"
+        }
+      },
+      {
+        "episode": 106,
+        "default_link": "https://t.me/tales_of_hearding_gods/92",
+        "qualities": {
+          "4K": "https://t.me/tales_of_hearding_gods/95",
+          "1080p": "https://t.me/tales_of_hearding_gods/92",
+          "720p": "https://t.me/tales_of_hearding_gods/93",
+          "480p": "https://t.me/tales_of_hearding_gods/94"
+        }
+      },
+      {
+        "episode": 107,
+        "default_link": "https://t.me/tales_of_hearding_gods/96",
+        "qualities": {
+          "4K": "https://t.me/tales_of_hearding_gods/99",
+          "1080p": "https://t.me/tales_of_hearding_gods/96",
+          "720p": "https://t.me/tales_of_hearding_gods/97",
+          "480p": "https://t.me/tales_of_hearding_gods/98"
+        }
+      },
+      {
+        "episode": 108,
+        "default_link": "https://t.me/tales_of_hearding_gods/100",
+        "qualities": {
+          "4K": "https://t.me/tales_of_hearding_gods/103",
+          "1080p": "https://t.me/tales_of_hearding_gods/100",
+          "720p": "https://t.me/tales_of_hearding_gods/101",
+          "480p": "https://t.me/tales_of_hearding_gods/102"
+        }
+      },
+      {
+        "episode": 109,
+        "default_link": "https://t.me/tales_of_hearding_gods/104",
+        "qualities": {
+          "1080p": "https://t.me/tales_of_hearding_gods/104",
+          "720p": "https://t.me/tales_of_hearding_gods/105",
+          "480p": "https://t.me/tales_of_hearding_gods/106"
+        }
+      },
+      {
+        "episode": 110,
+        "default_link": "https://t.me/tales_of_hearding_gods/107",
+        "qualities": {
+          "1080p": "https://t.me/tales_of_hearding_gods/107",
+          "720p": "https://t.me/tales_of_hearding_gods/108",
+          "480p": "https://t.me/tales_of_hearding_gods/109"
+        }
+      },
+      {
+        "episode": 111,
+        "default_link": "https://t.me/tales_of_hearding_gods/110",
+        "qualities": {
+          "1080p": "https://t.me/tales_of_hearding_gods/110",
+          "720p": "https://t.me/tales_of_hearding_gods/111",
+          "480p": "https://t.me/tales_of_hearding_gods/112"
+        }
+      },
+      {
+        "episode": 112,
+        "default_link": "https://t.me/tales_of_hearding_gods/115",
+        "qualities": {
+          "4K": "https://t.me/tales_of_hearding_gods/118",
+          "1080p": "https://t.me/tales_of_hearding_gods/115",
+          "720p": "https://t.me/tales_of_hearding_gods/116",
+          "480p": "https://t.me/tales_of_hearding_gods/117"
+        }
+      }
+    ],
+    "poster_local": "posters/donghua/tales-of-herding-gods.webp",
+    "poster_remote": "https://image.tmdb.org/t/p/w500/k6q3k6lUvjbYdgQyqIGVaY9VlAm.jpg",
+    "backdrop_remote": "https://image.tmdb.org/t/p/w1280/3XYx3pQh2sKRnc9CI9tY7UU2SPv.jpg",
+    "accent_color": "#c66c4b",
+    "platform": null
+  },
+  {
+    "id": "martial-master",
+    "category": "donghua",
+    "title": "Martial Master",
+    "channel_username": "Martial_Master_S1",
+    "channel_link": "https://t.me/Martial_Master_S1",
+    "year": null,
+    "country": "China",
+    "status": "Ongoing",
+    "is_completed_tag": false,
+    "has_sub_indo": true,
+    "season_label": "S.1",
+    "rating": null,
+    "genres": [
+      "Animation",
+      "Action",
+      "Fantasy"
+    ],
+    "studio": null,
+    "studios": [],
+    "latest_episode": 715,
+    "total_uploaded_episodes": 54,
+    "total_episodes": 54,
+    "latest_update": "2026-12-06T04:21:45+00:00",
+    "synopsis": "Saksikan serial animasi Martial Master subtitle Bahasa Indonesia kualitas HD terbaru.",
+    "episodes": [
+      {
+        "episode": 659,
+        "default_link": "https://t.me/Martial_Master_S1/7",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/7",
+          "720p": "https://t.me/Martial_Master_S1/6"
+        }
+      },
+      {
+        "episode": 660,
+        "default_link": "https://t.me/Martial_Master_S1/9",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/9",
+          "720p": "https://t.me/Martial_Master_S1/8"
+        }
+      },
+      {
+        "episode": 661,
+        "default_link": "https://t.me/Martial_Master_S1/10",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/10"
+        }
+      },
+      {
+        "episode": 662,
+        "default_link": "https://t.me/Martial_Master_S1/11",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/11"
+        }
+      },
+      {
+        "episode": 663,
+        "default_link": "https://t.me/Martial_Master_S1/12",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/12"
+        }
+      },
+      {
+        "episode": 665,
+        "default_link": "https://t.me/Martial_Master_S1/15",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/15"
+        }
+      },
+      {
+        "episode": 666,
+        "default_link": "https://t.me/Martial_Master_S1/16",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/16"
+        }
+      },
+      {
+        "episode": 667,
+        "default_link": "https://t.me/Martial_Master_S1/17",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/17"
+        }
+      },
+      {
+        "episode": 668,
+        "default_link": "https://t.me/Martial_Master_S1/18",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/18"
+        }
+      },
+      {
+        "episode": 670,
+        "default_link": "https://t.me/Martial_Master_S1/19",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/19"
+        }
+      },
+      {
+        "episode": 671,
+        "default_link": "https://t.me/Martial_Master_S1/20",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/20"
+        }
+      },
+      {
+        "episode": 672,
+        "default_link": "https://t.me/Martial_Master_S1/21",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/21"
+        }
+      },
+      {
+        "episode": 673,
+        "default_link": "https://t.me/Martial_Master_S1/23",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/23"
+        }
+      },
+      {
+        "episode": 674,
+        "default_link": "https://t.me/Martial_Master_S1/24",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/24"
+        }
+      },
+      {
+        "episode": 675,
+        "default_link": "https://t.me/Martial_Master_S1/25",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/25"
+        }
+      },
+      {
+        "episode": 676,
+        "default_link": "https://t.me/Martial_Master_S1/26",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/26"
+        }
+      },
+      {
+        "episode": 677,
+        "default_link": "https://t.me/Martial_Master_S1/27",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/27"
+        }
+      },
+      {
+        "episode": 678,
+        "default_link": "https://t.me/Martial_Master_S1/28",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/28"
+        }
+      },
+      {
+        "episode": 679,
+        "default_link": "https://t.me/Martial_Master_S1/29",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/29"
+        }
+      },
+      {
+        "episode": 680,
+        "default_link": "https://t.me/Martial_Master_S1/30",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/30"
+        }
+      },
+      {
+        "episode": 681,
+        "default_link": "https://t.me/Martial_Master_S1/31",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/31"
+        }
+      },
+      {
+        "episode": 682,
+        "default_link": "https://t.me/Martial_Master_S1/32",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/32"
+        }
+      },
+      {
+        "episode": 683,
+        "default_link": "https://t.me/Martial_Master_S1/33",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/33"
+        }
+      },
+      {
+        "episode": 684,
+        "default_link": "https://t.me/Martial_Master_S1/34",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/34"
+        }
+      },
+      {
+        "episode": 685,
+        "default_link": "https://t.me/Martial_Master_S1/35",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/35"
+        }
+      },
+      {
+        "episode": 686,
+        "default_link": "https://t.me/Martial_Master_S1/36",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/36"
+        }
+      },
+      {
+        "episode": 687,
+        "default_link": "https://t.me/Martial_Master_S1/37",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/37"
+        }
+      },
+      {
+        "episode": 688,
+        "default_link": "https://t.me/Martial_Master_S1/38",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/38",
+          "720p": "https://t.me/Martial_Master_S1/39"
+        }
+      },
+      {
+        "episode": 689,
+        "default_link": "https://t.me/Martial_Master_S1/43",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/43",
+          "720p": "https://t.me/Martial_Master_S1/44"
+        }
+      },
+      {
+        "episode": 690,
+        "default_link": "https://t.me/Martial_Master_S1/45",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/45",
+          "720p": "https://t.me/Martial_Master_S1/46"
+        }
+      },
+      {
+        "episode": 691,
+        "default_link": "https://t.me/Martial_Master_S1/47",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/47",
+          "720p": "https://t.me/Martial_Master_S1/48"
+        }
+      },
+      {
+        "episode": 692,
+        "default_link": "https://t.me/Martial_Master_S1/49",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/49",
+          "720p": "https://t.me/Martial_Master_S1/50"
+        }
+      },
+      {
+        "episode": 693,
+        "default_link": "https://t.me/Martial_Master_S1/51",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/51",
+          "720p": "https://t.me/Martial_Master_S1/52"
+        }
+      },
+      {
+        "episode": 694,
+        "default_link": "https://t.me/Martial_Master_S1/53",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/53",
+          "720p": "https://t.me/Martial_Master_S1/54",
+          "480p": "https://t.me/Martial_Master_S1/55"
+        }
+      },
+      {
+        "episode": 695,
+        "default_link": "https://t.me/Martial_Master_S1/56",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/56",
+          "720p": "https://t.me/Martial_Master_S1/57",
+          "480p": "https://t.me/Martial_Master_S1/58"
+        }
+      },
+      {
+        "episode": 696,
+        "default_link": "https://t.me/Martial_Master_S1/59",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/59",
+          "720p": "https://t.me/Martial_Master_S1/60",
+          "480p": "https://t.me/Martial_Master_S1/61"
+        }
+      },
+      {
+        "episode": 697,
+        "default_link": "https://t.me/Martial_Master_S1/62",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/62",
+          "720p": "https://t.me/Martial_Master_S1/63",
+          "480p": "https://t.me/Martial_Master_S1/64"
+        }
+      },
+      {
+        "episode": 698,
+        "default_link": "https://t.me/Martial_Master_S1/65",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/65",
+          "720p": "https://t.me/Martial_Master_S1/66",
+          "480p": "https://t.me/Martial_Master_S1/67"
+        }
+      },
+      {
+        "episode": 699,
+        "default_link": "https://t.me/Martial_Master_S1/68",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/68",
+          "720p": "https://t.me/Martial_Master_S1/69",
+          "480p": "https://t.me/Martial_Master_S1/70"
+        }
+      },
+      {
+        "episode": 700,
+        "default_link": "https://t.me/Martial_Master_S1/71",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/71",
+          "720p": "https://t.me/Martial_Master_S1/72",
+          "480p": "https://t.me/Martial_Master_S1/73"
+        }
+      },
+      {
+        "episode": 701,
+        "default_link": "https://t.me/Martial_Master_S1/74",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/74",
+          "720p": "https://t.me/Martial_Master_S1/75",
+          "480p": "https://t.me/Martial_Master_S1/76"
+        }
+      },
+      {
+        "episode": 702,
+        "default_link": "https://t.me/Martial_Master_S1/77",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/77",
+          "720p": "https://t.me/Martial_Master_S1/78",
+          "480p": "https://t.me/Martial_Master_S1/79"
+        }
+      },
+      {
+        "episode": 703,
+        "default_link": "https://t.me/Martial_Master_S1/80",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/80",
+          "720p": "https://t.me/Martial_Master_S1/81",
+          "480p": "https://t.me/Martial_Master_S1/82"
+        }
+      },
+      {
+        "episode": 704,
+        "default_link": "https://t.me/Martial_Master_S1/83",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/83",
+          "720p": "https://t.me/Martial_Master_S1/84"
+        }
+      },
+      {
+        "episode": 705,
+        "default_link": "https://t.me/Martial_Master_S1/85",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/85",
+          "720p": "https://t.me/Martial_Master_S1/86"
+        }
+      },
+      {
+        "episode": 706,
+        "default_link": "https://t.me/Martial_Master_S1/87",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/87",
+          "720p": "https://t.me/Martial_Master_S1/88"
+        }
+      },
+      {
+        "episode": 707,
+        "default_link": "https://t.me/Martial_Master_S1/89",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/89",
+          "720p": "https://t.me/Martial_Master_S1/90"
+        }
+      },
+      {
+        "episode": 708,
+        "default_link": "https://t.me/Martial_Master_S1/91",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/91",
+          "720p": "https://t.me/Martial_Master_S1/92"
+        }
+      },
+      {
+        "episode": 709,
+        "default_link": "https://t.me/Martial_Master_S1/93",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/93",
+          "720p": "https://t.me/Martial_Master_S1/94"
+        }
+      },
+      {
+        "episode": 710,
+        "default_link": "https://t.me/Martial_Master_S1/95",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/95",
+          "720p": "https://t.me/Martial_Master_S1/96"
+        }
+      },
+      {
+        "episode": 711,
+        "default_link": "https://t.me/Martial_Master_S1/97",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/97",
+          "720p": "https://t.me/Martial_Master_S1/98",
+          "480p": "https://t.me/Martial_Master_S1/99"
+        }
+      },
+      {
+        "episode": 712,
+        "default_link": "https://t.me/Martial_Master_S1/100",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/100",
+          "720p": "https://t.me/Martial_Master_S1/101"
+        }
+      },
+      {
+        "episode": 714,
+        "default_link": "https://t.me/Martial_Master_S1/102",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/102",
+          "720p": "https://t.me/Martial_Master_S1/103"
+        }
+      },
+      {
+        "episode": 715,
+        "default_link": "https://t.me/Martial_Master_S1/104",
+        "qualities": {
+          "1080p": "https://t.me/Martial_Master_S1/104",
+          "720p": "https://t.me/Martial_Master_S1/105"
+        }
+      }
+    ],
+    "poster_local": "posters/donghua/martial-master.webp",
+    "poster_remote": null,
+    "backdrop_remote": null,
+    "accent_color": "#c69857",
+    "platform": null
+  },
+  {
+    "id": "black-clover-s2",
+    "category": "donghua",
+    "title": "Black Clover S2",
+    "channel_username": "Black_Clover_S2_2026",
+    "channel_link": "https://t.me/Black_Clover_S2_2026",
+    "year": 2026,
+    "country": "Jepang",
+    "status": "Ongoing",
+    "is_completed_tag": false,
+    "has_sub_indo": true,
+    "season_label": "S.2",
+    "rating": 8.8,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Fantasy"
+    ],
+    "studio": "Studio Pierrot",
+    "studios": [
+      "Studio Pierrot"
+    ],
+    "latest_episode": 10,
+    "total_uploaded_episodes": 10,
+    "total_episodes": 10,
+    "latest_update": "2026-12-06T04:19:29+00:00",
+    "synopsis": "As tyranny engulfs the Clover Kingdom, Asta and the Magic Knights launch a desperate raid on the Spade Kingdom to rescue their squad captains from the Dark Triad. But their mission leads them into a brutal battle against forces beyond anything they’ve ever faced. Now, Asta must rise above impossible odds to protect his friends and honor the promise he made to Yuno.",
+    "episodes": [
+      {
+        "episode": 1,
+        "default_link": "https://t.me/Black_Clover_S2_2026/5",
+        "qualities": {
+          "1080p": "https://t.me/Black_Clover_S2_2026/5",
+          "720p": "https://t.me/Black_Clover_S2_2026/6",
+          "480p": "https://t.me/Black_Clover_S2_2026/7"
+        }
+      },
+      {
+        "episode": 2,
+        "default_link": "https://t.me/Black_Clover_S2_2026/8",
+        "qualities": {
+          "1080p": "https://t.me/Black_Clover_S2_2026/8",
+          "720p": "https://t.me/Black_Clover_S2_2026/9",
+          "480p": "https://t.me/Black_Clover_S2_2026/10"
+        }
+      },
+      {
+        "episode": 3,
+        "default_link": "https://t.me/Black_Clover_S2_2026/13",
+        "qualities": {
+          "1080p": "https://t.me/Black_Clover_S2_2026/13",
+          "720p": "https://t.me/Black_Clover_S2_2026/14",
+          "480p": "https://t.me/Black_Clover_S2_2026/15"
+        }
+      },
+      {
+        "episode": 4,
+        "default_link": "https://t.me/Black_Clover_S2_2026/16",
+        "qualities": {
+          "1080p": "https://t.me/Black_Clover_S2_2026/16",
+          "720p": "https://t.me/Black_Clover_S2_2026/17",
+          "480p": "https://t.me/Black_Clover_S2_2026/18"
+        }
+      },
+      {
+        "episode": 5,
+        "default_link": "https://t.me/Black_Clover_S2_2026/19",
+        "qualities": {
+          "1080p": "https://t.me/Black_Clover_S2_2026/19",
+          "720p": "https://t.me/Black_Clover_S2_2026/20",
+          "480p": "https://t.me/Black_Clover_S2_2026/21"
+        }
+      },
+      {
+        "episode": 6,
+        "default_link": "https://t.me/Black_Clover_S2_2026/22",
+        "qualities": {
+          "1080p": "https://t.me/Black_Clover_S2_2026/22",
+          "720p": "https://t.me/Black_Clover_S2_2026/23",
+          "480p": "https://t.me/Black_Clover_S2_2026/24"
+        }
+      },
+      {
+        "episode": 7,
+        "default_link": "https://t.me/Black_Clover_S2_2026/25",
+        "qualities": {
+          "720p": "https://t.me/Black_Clover_S2_2026/25",
+          "480p": "https://t.me/Black_Clover_S2_2026/26"
+        }
+      },
+      {
+        "episode": 8,
+        "default_link": "https://t.me/Black_Clover_S2_2026/29",
+        "qualities": {
+          "1080p": "https://t.me/Black_Clover_S2_2026/29",
+          "720p": "https://t.me/Black_Clover_S2_2026/30"
+        }
+      },
+      {
+        "episode": 9,
+        "default_link": "https://t.me/Black_Clover_S2_2026/31",
+        "qualities": {
+          "1080p": "https://t.me/Black_Clover_S2_2026/31",
+          "720p": "https://t.me/Black_Clover_S2_2026/32"
+        }
+      },
+      {
+        "episode": 10,
+        "default_link": "https://t.me/Black_Clover_S2_2026/33",
+        "qualities": {
+          "1080p": "https://t.me/Black_Clover_S2_2026/33",
+          "720p": "https://t.me/Black_Clover_S2_2026/34"
+        }
+      }
+    ],
+    "poster_local": "posters/donghua/black-clover-s2.webp",
+    "poster_remote": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195604-tSZcfKbVqSEG.jpg",
+    "backdrop_remote": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/195604-lQpCzTziSA17.jpg",
+    "accent_color": "#c6552f",
+    "platform": null
+  },
+  {
     "id": "dao-of-the-bizarre-immortal",
     "category": "donghua",
     "title": "Dao of the Bizarre Immortal",
@@ -60,7 +1256,7 @@
     "poster_local": "posters/donghua/dao-of-the-bizarre-immortal.webp",
     "poster_remote": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205907-cVBg9IZbVXPE.jpg",
     "backdrop_remote": null,
-    "accent_color": "#c64d58",
+    "accent_color": "#c64c58",
     "platform": null
   },
   {
@@ -6300,449 +7496,6 @@
     "platform": null
   },
   {
-    "id": "martial-master",
-    "category": "donghua",
-    "title": "Martial Master",
-    "channel_username": "Martial_Master_S1",
-    "channel_link": "https://t.me/Martial_Master_S1",
-    "year": null,
-    "country": "China",
-    "status": "Ongoing",
-    "is_completed_tag": false,
-    "has_sub_indo": true,
-    "season_label": "S.1",
-    "rating": null,
-    "genres": [
-      "Animation",
-      "Action",
-      "Fantasy"
-    ],
-    "studio": null,
-    "studios": [],
-    "latest_episode": 714,
-    "total_uploaded_episodes": 53,
-    "total_episodes": 53,
-    "latest_update": "2026-12-01T14:26:35+00:00",
-    "synopsis": "Saksikan serial animasi Martial Master subtitle Bahasa Indonesia kualitas HD terbaru.",
-    "episodes": [
-      {
-        "episode": 659,
-        "default_link": "https://t.me/Martial_Master_S1/7",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/7",
-          "720p": "https://t.me/Martial_Master_S1/6"
-        }
-      },
-      {
-        "episode": 660,
-        "default_link": "https://t.me/Martial_Master_S1/9",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/9",
-          "720p": "https://t.me/Martial_Master_S1/8"
-        }
-      },
-      {
-        "episode": 661,
-        "default_link": "https://t.me/Martial_Master_S1/10",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/10"
-        }
-      },
-      {
-        "episode": 662,
-        "default_link": "https://t.me/Martial_Master_S1/11",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/11"
-        }
-      },
-      {
-        "episode": 663,
-        "default_link": "https://t.me/Martial_Master_S1/12",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/12"
-        }
-      },
-      {
-        "episode": 665,
-        "default_link": "https://t.me/Martial_Master_S1/15",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/15"
-        }
-      },
-      {
-        "episode": 666,
-        "default_link": "https://t.me/Martial_Master_S1/16",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/16"
-        }
-      },
-      {
-        "episode": 667,
-        "default_link": "https://t.me/Martial_Master_S1/17",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/17"
-        }
-      },
-      {
-        "episode": 668,
-        "default_link": "https://t.me/Martial_Master_S1/18",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/18"
-        }
-      },
-      {
-        "episode": 670,
-        "default_link": "https://t.me/Martial_Master_S1/19",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/19"
-        }
-      },
-      {
-        "episode": 671,
-        "default_link": "https://t.me/Martial_Master_S1/20",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/20"
-        }
-      },
-      {
-        "episode": 672,
-        "default_link": "https://t.me/Martial_Master_S1/21",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/21"
-        }
-      },
-      {
-        "episode": 673,
-        "default_link": "https://t.me/Martial_Master_S1/23",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/23"
-        }
-      },
-      {
-        "episode": 674,
-        "default_link": "https://t.me/Martial_Master_S1/24",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/24"
-        }
-      },
-      {
-        "episode": 675,
-        "default_link": "https://t.me/Martial_Master_S1/25",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/25"
-        }
-      },
-      {
-        "episode": 676,
-        "default_link": "https://t.me/Martial_Master_S1/26",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/26"
-        }
-      },
-      {
-        "episode": 677,
-        "default_link": "https://t.me/Martial_Master_S1/27",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/27"
-        }
-      },
-      {
-        "episode": 678,
-        "default_link": "https://t.me/Martial_Master_S1/28",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/28"
-        }
-      },
-      {
-        "episode": 679,
-        "default_link": "https://t.me/Martial_Master_S1/29",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/29"
-        }
-      },
-      {
-        "episode": 680,
-        "default_link": "https://t.me/Martial_Master_S1/30",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/30"
-        }
-      },
-      {
-        "episode": 681,
-        "default_link": "https://t.me/Martial_Master_S1/31",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/31"
-        }
-      },
-      {
-        "episode": 682,
-        "default_link": "https://t.me/Martial_Master_S1/32",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/32"
-        }
-      },
-      {
-        "episode": 683,
-        "default_link": "https://t.me/Martial_Master_S1/33",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/33"
-        }
-      },
-      {
-        "episode": 684,
-        "default_link": "https://t.me/Martial_Master_S1/34",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/34"
-        }
-      },
-      {
-        "episode": 685,
-        "default_link": "https://t.me/Martial_Master_S1/35",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/35"
-        }
-      },
-      {
-        "episode": 686,
-        "default_link": "https://t.me/Martial_Master_S1/36",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/36"
-        }
-      },
-      {
-        "episode": 687,
-        "default_link": "https://t.me/Martial_Master_S1/37",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/37"
-        }
-      },
-      {
-        "episode": 688,
-        "default_link": "https://t.me/Martial_Master_S1/38",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/38",
-          "720p": "https://t.me/Martial_Master_S1/39"
-        }
-      },
-      {
-        "episode": 689,
-        "default_link": "https://t.me/Martial_Master_S1/43",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/43",
-          "720p": "https://t.me/Martial_Master_S1/44"
-        }
-      },
-      {
-        "episode": 690,
-        "default_link": "https://t.me/Martial_Master_S1/45",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/45",
-          "720p": "https://t.me/Martial_Master_S1/46"
-        }
-      },
-      {
-        "episode": 691,
-        "default_link": "https://t.me/Martial_Master_S1/47",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/47",
-          "720p": "https://t.me/Martial_Master_S1/48"
-        }
-      },
-      {
-        "episode": 692,
-        "default_link": "https://t.me/Martial_Master_S1/49",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/49",
-          "720p": "https://t.me/Martial_Master_S1/50"
-        }
-      },
-      {
-        "episode": 693,
-        "default_link": "https://t.me/Martial_Master_S1/51",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/51",
-          "720p": "https://t.me/Martial_Master_S1/52"
-        }
-      },
-      {
-        "episode": 694,
-        "default_link": "https://t.me/Martial_Master_S1/53",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/53",
-          "720p": "https://t.me/Martial_Master_S1/54",
-          "480p": "https://t.me/Martial_Master_S1/55"
-        }
-      },
-      {
-        "episode": 695,
-        "default_link": "https://t.me/Martial_Master_S1/56",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/56",
-          "720p": "https://t.me/Martial_Master_S1/57",
-          "480p": "https://t.me/Martial_Master_S1/58"
-        }
-      },
-      {
-        "episode": 696,
-        "default_link": "https://t.me/Martial_Master_S1/59",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/59",
-          "720p": "https://t.me/Martial_Master_S1/60",
-          "480p": "https://t.me/Martial_Master_S1/61"
-        }
-      },
-      {
-        "episode": 697,
-        "default_link": "https://t.me/Martial_Master_S1/62",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/62",
-          "720p": "https://t.me/Martial_Master_S1/63",
-          "480p": "https://t.me/Martial_Master_S1/64"
-        }
-      },
-      {
-        "episode": 698,
-        "default_link": "https://t.me/Martial_Master_S1/65",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/65",
-          "720p": "https://t.me/Martial_Master_S1/66",
-          "480p": "https://t.me/Martial_Master_S1/67"
-        }
-      },
-      {
-        "episode": 699,
-        "default_link": "https://t.me/Martial_Master_S1/68",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/68",
-          "720p": "https://t.me/Martial_Master_S1/69",
-          "480p": "https://t.me/Martial_Master_S1/70"
-        }
-      },
-      {
-        "episode": 700,
-        "default_link": "https://t.me/Martial_Master_S1/71",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/71",
-          "720p": "https://t.me/Martial_Master_S1/72",
-          "480p": "https://t.me/Martial_Master_S1/73"
-        }
-      },
-      {
-        "episode": 701,
-        "default_link": "https://t.me/Martial_Master_S1/74",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/74",
-          "720p": "https://t.me/Martial_Master_S1/75",
-          "480p": "https://t.me/Martial_Master_S1/76"
-        }
-      },
-      {
-        "episode": 702,
-        "default_link": "https://t.me/Martial_Master_S1/77",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/77",
-          "720p": "https://t.me/Martial_Master_S1/78",
-          "480p": "https://t.me/Martial_Master_S1/79"
-        }
-      },
-      {
-        "episode": 703,
-        "default_link": "https://t.me/Martial_Master_S1/80",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/80",
-          "720p": "https://t.me/Martial_Master_S1/81",
-          "480p": "https://t.me/Martial_Master_S1/82"
-        }
-      },
-      {
-        "episode": 704,
-        "default_link": "https://t.me/Martial_Master_S1/83",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/83",
-          "720p": "https://t.me/Martial_Master_S1/84"
-        }
-      },
-      {
-        "episode": 705,
-        "default_link": "https://t.me/Martial_Master_S1/85",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/85",
-          "720p": "https://t.me/Martial_Master_S1/86"
-        }
-      },
-      {
-        "episode": 706,
-        "default_link": "https://t.me/Martial_Master_S1/87",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/87",
-          "720p": "https://t.me/Martial_Master_S1/88"
-        }
-      },
-      {
-        "episode": 707,
-        "default_link": "https://t.me/Martial_Master_S1/89",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/89",
-          "720p": "https://t.me/Martial_Master_S1/90"
-        }
-      },
-      {
-        "episode": 708,
-        "default_link": "https://t.me/Martial_Master_S1/91",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/91",
-          "720p": "https://t.me/Martial_Master_S1/92"
-        }
-      },
-      {
-        "episode": 709,
-        "default_link": "https://t.me/Martial_Master_S1/93",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/93",
-          "720p": "https://t.me/Martial_Master_S1/94"
-        }
-      },
-      {
-        "episode": 710,
-        "default_link": "https://t.me/Martial_Master_S1/95",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/95",
-          "720p": "https://t.me/Martial_Master_S1/96"
-        }
-      },
-      {
-        "episode": 711,
-        "default_link": "https://t.me/Martial_Master_S1/97",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/97",
-          "720p": "https://t.me/Martial_Master_S1/98",
-          "480p": "https://t.me/Martial_Master_S1/99"
-        }
-      },
-      {
-        "episode": 712,
-        "default_link": "https://t.me/Martial_Master_S1/100",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/100",
-          "720p": "https://t.me/Martial_Master_S1/101"
-        }
-      },
-      {
-        "episode": 714,
-        "default_link": "https://t.me/Martial_Master_S1/102",
-        "qualities": {
-          "1080p": "https://t.me/Martial_Master_S1/102",
-          "720p": "https://t.me/Martial_Master_S1/103"
-        }
-      }
-    ],
-    "poster_local": "posters/donghua/martial-master.webp",
-    "poster_remote": null,
-    "backdrop_remote": null,
-    "accent_color": "#c69857",
-    "platform": null
-  },
-  {
     "id": "shrouding-the-heavens",
     "category": "donghua",
     "title": "Shrouding the Heavens",
@@ -7737,723 +8490,6 @@
     "poster_remote": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206814-PVVzRbf1IQpe.jpg",
     "backdrop_remote": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/206814-ARuwrZJAGONN.jpg",
     "accent_color": "#4675c6",
-    "platform": null
-  },
-  {
-    "id": "renegade-immortal",
-    "category": "donghua",
-    "title": "Renegade Immortal",
-    "channel_username": "Renegade_Immortal1",
-    "channel_link": "https://t.me/Renegade_Immortal1",
-    "year": 2023,
-    "country": "China",
-    "status": "Ongoing",
-    "is_completed_tag": false,
-    "has_sub_indo": true,
-    "season_label": "S.1",
-    "rating": 8.3,
-    "genres": [
-      "Animation",
-      "Drama",
-      "Action",
-      "Adventure"
-    ],
-    "studio": null,
-    "studios": [],
-    "latest_episode": 169,
-    "total_uploaded_episodes": 32,
-    "total_episodes": 32,
-    "latest_update": "2026-11-29T12:49:45+00:00",
-    "synopsis": "Wang Lin adalah anak yang sangat cerdas dengan orang tua yang penuh kasih. Meskipun dia dan orang tuanya dijauhi oleh anggota keluarga mereka yang lain, orang tuanya selalu berharap besar bahwa suatu hari dia akan menjadi seseorang yang hebat.",
-    "episodes": [
-      {
-        "episode": 1,
-        "default_link": "https://t.me/Renegade_Immortal1/193",
-        "qualities": {
-          "4K": "https://t.me/Renegade_Immortal1/196",
-          "1080p": "https://t.me/Renegade_Immortal1/193",
-          "720p": "https://t.me/Renegade_Immortal1/191"
-        }
-      },
-      {
-        "episode": 2,
-        "default_link": "https://t.me/Renegade_Immortal1/197",
-        "qualities": {
-          "4K": "https://t.me/Renegade_Immortal1/197"
-        }
-      },
-      {
-        "episode": 3,
-        "default_link": "https://t.me/Renegade_Immortal1/198",
-        "qualities": {
-          "4K": "https://t.me/Renegade_Immortal1/198"
-        }
-      },
-      {
-        "episode": 141,
-        "default_link": "https://t.me/Renegade_Immortal1/73",
-        "qualities": {
-          "1080p": "https://t.me/Renegade_Immortal1/73",
-          "720p": "https://t.me/Renegade_Immortal1/72"
-        }
-      },
-      {
-        "episode": 142,
-        "default_link": "https://t.me/Renegade_Immortal1/75",
-        "qualities": {
-          "1080p": "https://t.me/Renegade_Immortal1/75",
-          "720p": "https://t.me/Renegade_Immortal1/76"
-        }
-      },
-      {
-        "episode": 143,
-        "default_link": "https://t.me/Renegade_Immortal1/84",
-        "qualities": {
-          "1080p": "https://t.me/Renegade_Immortal1/84",
-          "720p": "https://t.me/Renegade_Immortal1/86"
-        }
-      },
-      {
-        "episode": 144,
-        "default_link": "https://t.me/Renegade_Immortal1/95",
-        "qualities": {
-          "1080p": "https://t.me/Renegade_Immortal1/95",
-          "720p": "https://t.me/Renegade_Immortal1/94"
-        }
-      },
-      {
-        "episode": 145,
-        "default_link": "https://t.me/Renegade_Immortal1/97",
-        "qualities": {
-          "4K": "https://t.me/Renegade_Immortal1/161",
-          "1080p": "https://t.me/Renegade_Immortal1/97",
-          "720p": "https://t.me/Renegade_Immortal1/98"
-        }
-      },
-      {
-        "episode": 146,
-        "default_link": "https://t.me/Renegade_Immortal1/108",
-        "qualities": {
-          "1080p": "https://t.me/Renegade_Immortal1/108",
-          "720p": "https://t.me/Renegade_Immortal1/107"
-        }
-      },
-      {
-        "episode": 147,
-        "default_link": "https://t.me/Renegade_Immortal1/115",
-        "qualities": {
-          "1080p": "https://t.me/Renegade_Immortal1/115",
-          "720p": "https://t.me/Renegade_Immortal1/114"
-        }
-      },
-      {
-        "episode": 148,
-        "default_link": "https://t.me/Renegade_Immortal1/118",
-        "qualities": {
-          "1080p": "https://t.me/Renegade_Immortal1/118",
-          "720p": "https://t.me/Renegade_Immortal1/117"
-        }
-      },
-      {
-        "episode": 149,
-        "default_link": "https://t.me/Renegade_Immortal1/127",
-        "qualities": {
-          "1080p": "https://t.me/Renegade_Immortal1/127",
-          "720p": "https://t.me/Renegade_Immortal1/126"
-        }
-      },
-      {
-        "episode": 150,
-        "default_link": "https://t.me/Renegade_Immortal1/131",
-        "qualities": {
-          "1080p": "https://t.me/Renegade_Immortal1/131",
-          "720p": "https://t.me/Renegade_Immortal1/130"
-        }
-      },
-      {
-        "episode": 151,
-        "default_link": "https://t.me/Renegade_Immortal1/139",
-        "qualities": {
-          "1080p": "https://t.me/Renegade_Immortal1/139",
-          "720p": "https://t.me/Renegade_Immortal1/138"
-        }
-      },
-      {
-        "episode": 152,
-        "default_link": "https://t.me/Renegade_Immortal1/144",
-        "qualities": {
-          "1080p": "https://t.me/Renegade_Immortal1/144",
-          "720p": "https://t.me/Renegade_Immortal1/145"
-        }
-      },
-      {
-        "episode": 153,
-        "default_link": "https://t.me/Renegade_Immortal1/147",
-        "qualities": {
-          "1080p": "https://t.me/Renegade_Immortal1/147",
-          "720p": "https://t.me/Renegade_Immortal1/148"
-        }
-      },
-      {
-        "episode": 154,
-        "default_link": "https://t.me/Renegade_Immortal1/151",
-        "qualities": {
-          "4K": "https://t.me/Renegade_Immortal1/153",
-          "1080p": "https://t.me/Renegade_Immortal1/151",
-          "720p": "https://t.me/Renegade_Immortal1/152"
-        }
-      },
-      {
-        "episode": 155,
-        "default_link": "https://t.me/Renegade_Immortal1/156",
-        "qualities": {
-          "1080p": "https://t.me/Renegade_Immortal1/156",
-          "720p": "https://t.me/Renegade_Immortal1/157"
-        }
-      },
-      {
-        "episode": 156,
-        "default_link": "https://t.me/Renegade_Immortal1/162",
-        "qualities": {
-          "4K": "https://t.me/Renegade_Immortal1/164",
-          "1080p": "https://t.me/Renegade_Immortal1/162",
-          "720p": "https://t.me/Renegade_Immortal1/163"
-        }
-      },
-      {
-        "episode": 157,
-        "default_link": "https://t.me/Renegade_Immortal1/169",
-        "qualities": {
-          "4K": "https://t.me/Renegade_Immortal1/172",
-          "1080p": "https://t.me/Renegade_Immortal1/169",
-          "720p": "https://t.me/Renegade_Immortal1/170"
-        }
-      },
-      {
-        "episode": 158,
-        "default_link": "https://t.me/Renegade_Immortal1/173",
-        "qualities": {
-          "4K": "https://t.me/Renegade_Immortal1/176",
-          "1080p": "https://t.me/Renegade_Immortal1/173",
-          "720p": "https://t.me/Renegade_Immortal1/174"
-        }
-      },
-      {
-        "episode": 159,
-        "default_link": "https://t.me/Renegade_Immortal1/177",
-        "qualities": {
-          "4K": "https://t.me/Renegade_Immortal1/180",
-          "1080p": "https://t.me/Renegade_Immortal1/177",
-          "720p": "https://t.me/Renegade_Immortal1/179",
-          "480p": "https://t.me/Renegade_Immortal1/178"
-        }
-      },
-      {
-        "episode": 160,
-        "default_link": "https://t.me/Renegade_Immortal1/184",
-        "qualities": {
-          "4K": "https://t.me/Renegade_Immortal1/187",
-          "1080p": "https://t.me/Renegade_Immortal1/184",
-          "720p": "https://t.me/Renegade_Immortal1/185",
-          "480p": "https://t.me/Renegade_Immortal1/186"
-        }
-      },
-      {
-        "episode": 161,
-        "default_link": "https://t.me/Renegade_Immortal1/199",
-        "qualities": {
-          "4K": "https://t.me/Renegade_Immortal1/202",
-          "1080p": "https://t.me/Renegade_Immortal1/199",
-          "720p": "https://t.me/Renegade_Immortal1/200",
-          "480p": "https://t.me/Renegade_Immortal1/201"
-        }
-      },
-      {
-        "episode": 162,
-        "default_link": "https://t.me/Renegade_Immortal1/205",
-        "qualities": {
-          "4K": "https://t.me/Renegade_Immortal1/208",
-          "1080p": "https://t.me/Renegade_Immortal1/205",
-          "720p": "https://t.me/Renegade_Immortal1/206",
-          "480p": "https://t.me/Renegade_Immortal1/207"
-        }
-      },
-      {
-        "episode": 163,
-        "default_link": "https://t.me/Renegade_Immortal1/210",
-        "qualities": {
-          "4K": "https://t.me/Renegade_Immortal1/213",
-          "1080p": "https://t.me/Renegade_Immortal1/210",
-          "720p": "https://t.me/Renegade_Immortal1/211",
-          "480p": "https://t.me/Renegade_Immortal1/212"
-        }
-      },
-      {
-        "episode": 164,
-        "default_link": "https://t.me/Renegade_Immortal1/214",
-        "qualities": {
-          "4K": "https://t.me/Renegade_Immortal1/218",
-          "1080p": "https://t.me/Renegade_Immortal1/214",
-          "720p": "https://t.me/Renegade_Immortal1/216",
-          "480p": "https://t.me/Renegade_Immortal1/215"
-        }
-      },
-      {
-        "episode": 165,
-        "default_link": "https://t.me/Renegade_Immortal1/220",
-        "qualities": {
-          "4K": "https://t.me/Renegade_Immortal1/223",
-          "1080p": "https://t.me/Renegade_Immortal1/220",
-          "720p": "https://t.me/Renegade_Immortal1/221",
-          "480p": "https://t.me/Renegade_Immortal1/222"
-        }
-      },
-      {
-        "episode": 166,
-        "default_link": "https://t.me/Renegade_Immortal1/225",
-        "qualities": {
-          "4K": "https://t.me/Renegade_Immortal1/228",
-          "1080p": "https://t.me/Renegade_Immortal1/225",
-          "720p": "https://t.me/Renegade_Immortal1/226",
-          "480p": "https://t.me/Renegade_Immortal1/227"
-        }
-      },
-      {
-        "episode": 167,
-        "default_link": "https://t.me/Renegade_Immortal1/229",
-        "qualities": {
-          "4K": "https://t.me/Renegade_Immortal1/232",
-          "1080p": "https://t.me/Renegade_Immortal1/229",
-          "720p": "https://t.me/Renegade_Immortal1/231",
-          "480p": "https://t.me/Renegade_Immortal1/230"
-        }
-      },
-      {
-        "episode": 168,
-        "default_link": "https://t.me/Renegade_Immortal1/233",
-        "qualities": {
-          "1080p": "https://t.me/Renegade_Immortal1/233",
-          "720p": "https://t.me/Renegade_Immortal1/234",
-          "480p": "https://t.me/Renegade_Immortal1/235"
-        }
-      },
-      {
-        "episode": 169,
-        "default_link": "https://t.me/Renegade_Immortal1/238",
-        "qualities": {
-          "4K": "https://t.me/Renegade_Immortal1/241",
-          "1080p": "https://t.me/Renegade_Immortal1/238",
-          "720p": "https://t.me/Renegade_Immortal1/239",
-          "480p": "https://t.me/Renegade_Immortal1/240"
-        }
-      }
-    ],
-    "poster_local": "posters/donghua/renegade-immortal.webp",
-    "poster_remote": "https://image.tmdb.org/t/p/w500/wbZVuX5wbliibnuzphp2EsEhqF5.jpg",
-    "backdrop_remote": "https://image.tmdb.org/t/p/w1280/crn53sSGWRZ8wAtEGso52nepEkz.jpg",
-    "accent_color": "#c63c35",
-    "platform": null
-  },
-  {
-    "id": "black-clover-s2",
-    "category": "donghua",
-    "title": "Black Clover S2",
-    "channel_username": "Black_Clover_S2_2026",
-    "channel_link": "https://t.me/Black_Clover_S2_2026",
-    "year": 2026,
-    "country": "Jepang",
-    "status": "Ongoing",
-    "is_completed_tag": false,
-    "has_sub_indo": true,
-    "season_label": "S.2",
-    "rating": 8.8,
-    "genres": [
-      "Action",
-      "Adventure",
-      "Comedy",
-      "Fantasy"
-    ],
-    "studio": "Studio Pierrot",
-    "studios": [
-      "Studio Pierrot"
-    ],
-    "latest_episode": 9,
-    "total_uploaded_episodes": 9,
-    "total_episodes": 9,
-    "latest_update": "2026-11-29T11:26:00+00:00",
-    "synopsis": "As tyranny engulfs the Clover Kingdom, Asta and the Magic Knights launch a desperate raid on the Spade Kingdom to rescue their squad captains from the Dark Triad. But their mission leads them into a brutal battle against forces beyond anything they’ve ever faced. Now, Asta must rise above impossible odds to protect his friends and honor the promise he made to Yuno.",
-    "episodes": [
-      {
-        "episode": 1,
-        "default_link": "https://t.me/Black_Clover_S2_2026/5",
-        "qualities": {
-          "1080p": "https://t.me/Black_Clover_S2_2026/5",
-          "720p": "https://t.me/Black_Clover_S2_2026/6",
-          "480p": "https://t.me/Black_Clover_S2_2026/7"
-        }
-      },
-      {
-        "episode": 2,
-        "default_link": "https://t.me/Black_Clover_S2_2026/8",
-        "qualities": {
-          "1080p": "https://t.me/Black_Clover_S2_2026/8",
-          "720p": "https://t.me/Black_Clover_S2_2026/9",
-          "480p": "https://t.me/Black_Clover_S2_2026/10"
-        }
-      },
-      {
-        "episode": 3,
-        "default_link": "https://t.me/Black_Clover_S2_2026/13",
-        "qualities": {
-          "1080p": "https://t.me/Black_Clover_S2_2026/13",
-          "720p": "https://t.me/Black_Clover_S2_2026/14",
-          "480p": "https://t.me/Black_Clover_S2_2026/15"
-        }
-      },
-      {
-        "episode": 4,
-        "default_link": "https://t.me/Black_Clover_S2_2026/16",
-        "qualities": {
-          "1080p": "https://t.me/Black_Clover_S2_2026/16",
-          "720p": "https://t.me/Black_Clover_S2_2026/17",
-          "480p": "https://t.me/Black_Clover_S2_2026/18"
-        }
-      },
-      {
-        "episode": 5,
-        "default_link": "https://t.me/Black_Clover_S2_2026/19",
-        "qualities": {
-          "1080p": "https://t.me/Black_Clover_S2_2026/19",
-          "720p": "https://t.me/Black_Clover_S2_2026/20",
-          "480p": "https://t.me/Black_Clover_S2_2026/21"
-        }
-      },
-      {
-        "episode": 6,
-        "default_link": "https://t.me/Black_Clover_S2_2026/22",
-        "qualities": {
-          "1080p": "https://t.me/Black_Clover_S2_2026/22",
-          "720p": "https://t.me/Black_Clover_S2_2026/23",
-          "480p": "https://t.me/Black_Clover_S2_2026/24"
-        }
-      },
-      {
-        "episode": 7,
-        "default_link": "https://t.me/Black_Clover_S2_2026/25",
-        "qualities": {
-          "720p": "https://t.me/Black_Clover_S2_2026/25",
-          "480p": "https://t.me/Black_Clover_S2_2026/26"
-        }
-      },
-      {
-        "episode": 8,
-        "default_link": "https://t.me/Black_Clover_S2_2026/29",
-        "qualities": {
-          "1080p": "https://t.me/Black_Clover_S2_2026/29",
-          "720p": "https://t.me/Black_Clover_S2_2026/30"
-        }
-      },
-      {
-        "episode": 9,
-        "default_link": "https://t.me/Black_Clover_S2_2026/31",
-        "qualities": {
-          "1080p": "https://t.me/Black_Clover_S2_2026/31",
-          "720p": "https://t.me/Black_Clover_S2_2026/32"
-        }
-      }
-    ],
-    "poster_local": "posters/donghua/black-clover-s2.webp",
-    "poster_remote": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195604-tSZcfKbVqSEG.jpg",
-    "backdrop_remote": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/195604-lQpCzTziSA17.jpg",
-    "accent_color": "#c6552f",
-    "platform": null
-  },
-  {
-    "id": "tales-of-herding-gods",
-    "category": "donghua",
-    "title": "Tales Of Herding Gods",
-    "channel_username": "tales_of_hearding_gods",
-    "channel_link": "https://t.me/tales_of_hearding_gods",
-    "year": 2024,
-    "country": "China",
-    "status": "Ongoing",
-    "is_completed_tag": false,
-    "has_sub_indo": true,
-    "season_label": "S.1",
-    "rating": 8.0,
-    "genres": [
-      "Animation",
-      "Sci-Fi",
-      "Fantasy",
-      "Action",
-      "Adventure"
-    ],
-    "studio": null,
-    "studios": [],
-    "latest_episode": 111,
-    "total_uploaded_episodes": 29,
-    "total_episodes": 29,
-    "latest_update": "2026-11-29T03:57:51+00:00",
-    "synopsis": "Di sebuah desa terpencil, tinggal sembilan orang tua misterius bersama seorang pemuda yang mereka besarkan, Qin Mu. Suatu hari, sapi yang digembalakan Qin Mu tiba-tiba berbicara, mengungkapkan bahwa Da Xu, tanah yang ditinggalkan para dewa, penuh dengan bahaya dan keindahan yang misterius.",
-    "episodes": [
-      {
-        "episode": 83,
-        "default_link": "https://t.me/tales_of_hearding_gods/9",
-        "qualities": {
-          "1080p": "https://t.me/tales_of_hearding_gods/9",
-          "720p": "https://t.me/tales_of_hearding_gods/8"
-        }
-      },
-      {
-        "episode": 84,
-        "default_link": "https://t.me/tales_of_hearding_gods/12",
-        "qualities": {
-          "1080p": "https://t.me/tales_of_hearding_gods/12"
-        }
-      },
-      {
-        "episode": 85,
-        "default_link": "https://t.me/tales_of_hearding_gods/14",
-        "qualities": {
-          "1080p": "https://t.me/tales_of_hearding_gods/14",
-          "720p": "https://t.me/tales_of_hearding_gods/13"
-        }
-      },
-      {
-        "episode": 86,
-        "default_link": "https://t.me/tales_of_hearding_gods/16",
-        "qualities": {
-          "1080p": "https://t.me/tales_of_hearding_gods/16",
-          "720p": "https://t.me/tales_of_hearding_gods/15"
-        }
-      },
-      {
-        "episode": 87,
-        "default_link": "https://t.me/tales_of_hearding_gods/18",
-        "qualities": {
-          "1080p": "https://t.me/tales_of_hearding_gods/18",
-          "720p": "https://t.me/tales_of_hearding_gods/17"
-        }
-      },
-      {
-        "episode": 88,
-        "default_link": "https://t.me/tales_of_hearding_gods/20",
-        "qualities": {
-          "1080p": "https://t.me/tales_of_hearding_gods/20",
-          "720p": "https://t.me/tales_of_hearding_gods/19"
-        }
-      },
-      {
-        "episode": 89,
-        "default_link": "https://t.me/tales_of_hearding_gods/24",
-        "qualities": {
-          "1080p": "https://t.me/tales_of_hearding_gods/24",
-          "720p": "https://t.me/tales_of_hearding_gods/23"
-        }
-      },
-      {
-        "episode": 90,
-        "default_link": "https://t.me/tales_of_hearding_gods/26",
-        "qualities": {
-          "1080p": "https://t.me/tales_of_hearding_gods/26",
-          "720p": "https://t.me/tales_of_hearding_gods/25"
-        }
-      },
-      {
-        "episode": 91,
-        "default_link": "https://t.me/tales_of_hearding_gods/29",
-        "qualities": {
-          "1080p": "https://t.me/tales_of_hearding_gods/29",
-          "720p": "https://t.me/tales_of_hearding_gods/28"
-        }
-      },
-      {
-        "episode": 92,
-        "default_link": "https://t.me/tales_of_hearding_gods/32",
-        "qualities": {
-          "1080p": "https://t.me/tales_of_hearding_gods/32",
-          "720p": "https://t.me/tales_of_hearding_gods/31"
-        }
-      },
-      {
-        "episode": 93,
-        "default_link": "https://t.me/tales_of_hearding_gods/35",
-        "qualities": {
-          "1080p": "https://t.me/tales_of_hearding_gods/35",
-          "720p": "https://t.me/tales_of_hearding_gods/36"
-        }
-      },
-      {
-        "episode": 94,
-        "default_link": "https://t.me/tales_of_hearding_gods/39",
-        "qualities": {
-          "1080p": "https://t.me/tales_of_hearding_gods/39",
-          "720p": "https://t.me/tales_of_hearding_gods/40"
-        }
-      },
-      {
-        "episode": 95,
-        "default_link": "https://t.me/tales_of_hearding_gods/42",
-        "qualities": {
-          "1080p": "https://t.me/tales_of_hearding_gods/42",
-          "720p": "https://t.me/tales_of_hearding_gods/43"
-        }
-      },
-      {
-        "episode": 96,
-        "default_link": "https://t.me/tales_of_hearding_gods/45",
-        "qualities": {
-          "1080p": "https://t.me/tales_of_hearding_gods/45",
-          "720p": "https://t.me/tales_of_hearding_gods/46"
-        }
-      },
-      {
-        "episode": 97,
-        "default_link": "https://t.me/tales_of_hearding_gods/48",
-        "qualities": {
-          "4K": "https://t.me/tales_of_hearding_gods/51",
-          "1080p": "https://t.me/tales_of_hearding_gods/48",
-          "720p": "https://t.me/tales_of_hearding_gods/50"
-        }
-      },
-      {
-        "episode": 98,
-        "default_link": "https://t.me/tales_of_hearding_gods/52",
-        "qualities": {
-          "4K": "https://t.me/tales_of_hearding_gods/55",
-          "1080p": "https://t.me/tales_of_hearding_gods/52",
-          "720p": "https://t.me/tales_of_hearding_gods/53"
-        }
-      },
-      {
-        "episode": 99,
-        "default_link": "https://t.me/tales_of_hearding_gods/59",
-        "qualities": {
-          "4K": "https://t.me/tales_of_hearding_gods/61",
-          "1080p": "https://t.me/tales_of_hearding_gods/59",
-          "720p": "https://t.me/tales_of_hearding_gods/60"
-        }
-      },
-      {
-        "episode": 100,
-        "default_link": "https://t.me/tales_of_hearding_gods/63",
-        "qualities": {
-          "4K": "https://t.me/tales_of_hearding_gods/65",
-          "1080p": "https://t.me/tales_of_hearding_gods/63",
-          "720p": "https://t.me/tales_of_hearding_gods/64"
-        }
-      },
-      {
-        "episode": 101,
-        "default_link": "https://t.me/tales_of_hearding_gods/66",
-        "qualities": {
-          "1080p": "https://t.me/tales_of_hearding_gods/66",
-          "720p": "https://t.me/tales_of_hearding_gods/67",
-          "480p": "https://t.me/tales_of_hearding_gods/68"
-        }
-      },
-      {
-        "episode": 102,
-        "default_link": "https://t.me/tales_of_hearding_gods/73",
-        "qualities": {
-          "4K": "https://t.me/tales_of_hearding_gods/76",
-          "1080p": "https://t.me/tales_of_hearding_gods/73",
-          "720p": "https://t.me/tales_of_hearding_gods/74",
-          "480p": "https://t.me/tales_of_hearding_gods/75"
-        }
-      },
-      {
-        "episode": 103,
-        "default_link": "https://t.me/tales_of_hearding_gods/78",
-        "qualities": {
-          "4K": "https://t.me/tales_of_hearding_gods/81",
-          "1080p": "https://t.me/tales_of_hearding_gods/78",
-          "720p": "https://t.me/tales_of_hearding_gods/79",
-          "480p": "https://t.me/tales_of_hearding_gods/80"
-        }
-      },
-      {
-        "episode": 104,
-        "default_link": "https://t.me/tales_of_hearding_gods/83",
-        "qualities": {
-          "4K": "https://t.me/tales_of_hearding_gods/86",
-          "1080p": "https://t.me/tales_of_hearding_gods/83",
-          "720p": "https://t.me/tales_of_hearding_gods/84",
-          "480p": "https://t.me/tales_of_hearding_gods/85"
-        }
-      },
-      {
-        "episode": 105,
-        "default_link": "https://t.me/tales_of_hearding_gods/88",
-        "qualities": {
-          "4K": "https://t.me/tales_of_hearding_gods/91",
-          "1080p": "https://t.me/tales_of_hearding_gods/88",
-          "720p": "https://t.me/tales_of_hearding_gods/89",
-          "480p": "https://t.me/tales_of_hearding_gods/90"
-        }
-      },
-      {
-        "episode": 106,
-        "default_link": "https://t.me/tales_of_hearding_gods/92",
-        "qualities": {
-          "4K": "https://t.me/tales_of_hearding_gods/95",
-          "1080p": "https://t.me/tales_of_hearding_gods/92",
-          "720p": "https://t.me/tales_of_hearding_gods/93",
-          "480p": "https://t.me/tales_of_hearding_gods/94"
-        }
-      },
-      {
-        "episode": 107,
-        "default_link": "https://t.me/tales_of_hearding_gods/96",
-        "qualities": {
-          "4K": "https://t.me/tales_of_hearding_gods/99",
-          "1080p": "https://t.me/tales_of_hearding_gods/96",
-          "720p": "https://t.me/tales_of_hearding_gods/97",
-          "480p": "https://t.me/tales_of_hearding_gods/98"
-        }
-      },
-      {
-        "episode": 108,
-        "default_link": "https://t.me/tales_of_hearding_gods/100",
-        "qualities": {
-          "4K": "https://t.me/tales_of_hearding_gods/103",
-          "1080p": "https://t.me/tales_of_hearding_gods/100",
-          "720p": "https://t.me/tales_of_hearding_gods/101",
-          "480p": "https://t.me/tales_of_hearding_gods/102"
-        }
-      },
-      {
-        "episode": 109,
-        "default_link": "https://t.me/tales_of_hearding_gods/104",
-        "qualities": {
-          "1080p": "https://t.me/tales_of_hearding_gods/104",
-          "720p": "https://t.me/tales_of_hearding_gods/105",
-          "480p": "https://t.me/tales_of_hearding_gods/106"
-        }
-      },
-      {
-        "episode": 110,
-        "default_link": "https://t.me/tales_of_hearding_gods/107",
-        "qualities": {
-          "1080p": "https://t.me/tales_of_hearding_gods/107",
-          "720p": "https://t.me/tales_of_hearding_gods/108",
-          "480p": "https://t.me/tales_of_hearding_gods/109"
-        }
-      },
-      {
-        "episode": 111,
-        "default_link": "https://t.me/tales_of_hearding_gods/110",
-        "qualities": {
-          "1080p": "https://t.me/tales_of_hearding_gods/110",
-          "720p": "https://t.me/tales_of_hearding_gods/111",
-          "480p": "https://t.me/tales_of_hearding_gods/112"
-        }
-      }
-    ],
-    "poster_local": "posters/donghua/tales-of-herding-gods.webp",
-    "poster_remote": "https://image.tmdb.org/t/p/w500/k6q3k6lUvjbYdgQyqIGVaY9VlAm.jpg",
-    "backdrop_remote": "https://image.tmdb.org/t/p/w1280/3XYx3pQh2sKRnc9CI9tY7UU2SPv.jpg",
-    "accent_color": "#c66c4b",
     "platform": null
   },
   {
